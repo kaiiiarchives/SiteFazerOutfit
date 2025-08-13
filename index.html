@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Roupas</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="products-container">
+            <h1>Catálogo de Roupas</h1>
+            <div class="tabs">
+                <button onclick="showCategory('camisas', event)" class="active">Camisas</button>
+                <button onclick="showCategory('blusas', event)">Blusas</button>
+                <button onclick="showCategory('calcas', event)">Calças</button>
+                <button onclick="showCategory('jorts', event)">Jorts</button>
+                <button onclick="showCategory('tênis', event)">Tênis</button>
+            </div>
+            <div class="grid" id="productGrid"></div>
+        </div>
+
+        <div class="look-builder">
+            <h2>Monte seu Outfit (<span id="lookCount">0</span>)</h2>
+            <div id="selectedLook">
+                <div id="top-section"></div>
+                <div id="middle-section"></div>
+                <div id="bottom-section"></div>
+            </div>
+            <button class="clear-look" onclick="clearLook()">Apagar Outfit</button>
+            <button class="save-look" onclick="saveLookAsImage()">Salvar Outfit como Imagem</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</body>
+</html>
